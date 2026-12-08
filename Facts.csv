@@ -1,0 +1,21 @@
+Order_ID,Customer,City,Category,Product,Quantity,Sales,Profit,Order_Date,Payment_Mode
+1001,Basha,Bengaluru,Technology,Laptop,1,65000,8500,2026-01-05,UPI
+1002,Ravi,Hyderabad,Furniture,Office Chair,2,12000,1800,2026-01-07,Card
+1003,John,Chennai,Office Supplies,Notebook,10,1500,300,2026-01-09,Cash
+1004,Priya,Pune,Technology,Mouse,3,2400,600,2026-01-12,UPI
+1005,Kiran,Mumbai,Furniture,Desk,1,18000,2500,2026-01-15,Net Banking
+1006,Anita,Delhi,Office Supplies,Pen Set,5,750,125,2026-01-18,Cash
+1007,Suresh,Bengaluru,Technology,Monitor,2,22000,3200,2026-01-20,Card
+1008,Meena,Hyderabad,Furniture,Bookshelf,1,9500,1100,2026-01-22,UPI
+1009,Arjun,Chennai,Office Supplies,Printer Paper,8,2000,400,2026-01-25,Card
+1010,Divya,Pune,Technology,Keyboard,2,3000,700,2026-01-28,UPI
+1011,Naveen,Mumbai,Furniture,Table,1,14000,1900,2026-02-02,Net Banking
+1012,Lakshmi,Delhi,Office Supplies,Stapler,4,1000,180,2026-02-05,Cash
+1013,Imran,Bengaluru,Technology,Tablet,1,28000,3600,2026-02-08,Card
+1014,Pooja,Hyderabad,Furniture,Sofa,1,32000,4200,2026-02-11,UPI
+1015,Vikram,Chennai,Office Supplies,File Folder,12,1800,360,2026-02-14,Cash
+1016,Sara,Pune,Technology,Webcam,2,5000,900,2026-02-17,Card
+1017,Manoj,Mumbai,Furniture,Cabinet,1,11000,1500,2026-02-20,Net Banking
+1018,Geeta,Delhi,Office Supplies,Marker,6,900,150,2026-02-23,UPI
+1019,Rahul,Bengaluru,Technology,Headphones,3,7500,1350,2026-02-26,Card
+1020,Sneha,Hyderabad,Furniture,Coffee Table,1,6500,800,2026-02-28,UPI
